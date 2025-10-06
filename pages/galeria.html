@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Blog | TiendaTech</title>
+    <meta
+      name="description"
+      content="Artículos, guías y novedades de hardware, periféricos y optimización de PCs."
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="topbar container">
+        <div class="branding">
+          <a class="logo" href="../index.html">⚡ Tienda<span>Tech</span></a>
+          <p class="tagline">Montajes y setups.</p>
+        </div>
+        <nav class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a class="active" href="galeria.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+          </ul>
+          <button
+            class="nav-toggle"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </nav>
+        <div class="utility">
+          <div class="search" role="search">
+            <input id="search" placeholder="Buscar..." autocomplete="off" />
+            <ul id="search-suggestions" class="suggestions" role="listbox"></ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content container" id="contenido">
+      <section class="section-head" aria-labelledby="blogTitle">
+        <h1 id="blogTitle">Blog de Tecnología</h1>
+        <p>
+          Consejos de optimización, comparativas de hardware, periféricos
+          recomendados y tendencias del mundo PC.
+        </p>
+        <div
+          class="chip-row"
+          style="
+            margin-top: 0.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+          "
+        >
+          <button class="chip" data-filter="todos">Todos</button>
+          <button class="chip" data-filter="hardware">Hardware</button>
+          <button class="chip" data-filter="perifericos">Periféricos</button>
+          <button class="chip" data-filter="rendimiento">Rendimiento</button>
+          <button class="chip" data-filter="setup">Setups</button>
+        </div>
+      </section>
+
+      <div class="grid blog-grid" id="blogGrid" aria-live="polite"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid container">
+        <div class="f-brand">
+          <div class="logo">⚡ Tienda<span>Tech</span></div>
+          <p>Rendimiento y confiabilidad.</p>
+        </div>
+        <nav class="f-nav">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="galeria.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+          </ul>
+        </nav>
+        <div class="f-contact">
+          <h4>Contacto</h4>
+          <ul class="contact-list">
+            <li>Email: contacto@tiendatech.com</li>
+            <li>Tel: +34 123 456 789</li>
+          </ul>
+        </div>
+        <div class="f-social">
+          <h4>Redes</h4>
+          <div class="social-buttons">
+           <a class="soc-btn" href="#" aria-label="Facebook">
+					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:middle;"><path d="M17 2.1h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3v3h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3v7a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-7h-2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h2v-3a5 5 0 0 1 5-5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+				</a>
+				<a class="soc-btn" href="#" aria-label="Twitter">
+					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:middle;"><path d="M22 5.92a8.38 8.38 0 0 1-2.36.65A4.13 4.13 0 0 0 21.4 4.1a8.19 8.19 0 0 1-2.6 1A4.11 4.11 0 0 0 12 8.09v.5A11.65 11.65 0 0 1 3 4.6a4.11 4.11 0 0 0 1.27 5.48A4.07 4.07 0 0 1 2.8 9v.05a4.11 4.11 0 0 0 3.29 4A4.09 4.09 0 0 1 3 13.1a4.13 4.13 0 0 0 3.83 2.85A8.24 8.24 0 0 1 2 18.13a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.36-.01-.54A8.18 8.18 0 0 0 22 5.92z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+				</a>
+				<a class="soc-btn" href="#" aria-label="Instagram">
+					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:middle;"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+				</a>
+          </div>
+        </div>
+      </div>
+      <div class="legal container">
+        <small>© <span id="year"></span> TiendaTech.</small>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/search.js"></script>
+    <script>
+      const POSTS = [
+        {
+          id: 1,
+          titulo: "Qué es y Cómo Funciona el CPU o Procesado",
+          tag: "hardware",
+          fecha: "2025-09-18",
+          resumen:
+            "Que es el procesador CPU o tambien conocido como Procesador.El término Procesador puede referirse a la unidad central de pro...",
+			img: "/images/Qué es y Cómo Funciona el CPU o Procesador.jpeg"
+		  		
+        },
+        {
+          id: 2,
+          titulo: "5 teclados mecánicos low-profile destacados",
+          tag: "perifericos",
+          fecha: "2025-08-30",
+          resumen:
+            "Sensación premium, switches rápidos y ergonomía sin sacrificar estética.",
+			img: "/images/Teclado blanco gamer.jpeg"
+
+        },
+        {
+          id: 3,
+          titulo: "Guía rápida: undervolt seguro en GPUs modernas",
+          tag: "rendimiento",
+          fecha: "2025-07-12",
+          resumen:
+            "Reduce temperatura y ruido manteniendo el rendimiento estable.",
+			img: "/images/Asus Introduces ROG ASTRAL RTX 50 Series with Built-In Gyroscopes and Accelerometers.jpeg"
+
+        },
+        {
+          id: 4,
+          titulo: "Iluminación inteligente: RGB funcional sin distracciones",
+          tag: "setup",
+          fecha: "2025-09-05",
+          resumen: "Configura escenas equilibradas para trabajo y juego.",
+			img: "/images/Dreamcolor _.jpeg"
+
+        },
+        {
+          id: 6,
+          titulo: "Ratones ultraligeros: métricas que importan",
+          tag: "perifericos",
+          fecha: "2025-09-09",
+          resumen:
+            "Peso, latencia inalámbrica y estabilidad del sensor en eSports.",
+			img: "/images/ratones para gamers.jpeg"
+
+        },
+        {
+          id: 8,
+          titulo: "Gestiona cables en escritorios minimalistas",
+          tag: "setup",
+          fecha: "2025-08-20",
+          resumen: "Rutinas simples para mantener orden y accesibilidad.",
+			img: "/images/Cable Management s.jpeg"
+
+        },
+      ];
+
+      const grid = document.getElementById("blogGrid");
+      const chipRow = document.querySelector(".chip-row");
+
+      function formateaFecha(iso) {
+        const d = new Date(iso);
+        return d
+          .toLocaleDateString("es-ES", { day: "2-digit", month: "short" })
+          .replace(".", "");
+      }
+
+      function renderPosts(filtro = "todos") {
+        grid.innerHTML = "";
+        const frag = document.createDocumentFragment();
+        POSTS.filter((p) => filtro === "todos" || p.tag === filtro).forEach(
+          (p) => {
+            const art = document.createElement("article");
+            art.className = "card blog-card";
+            art.tabIndex = 0;
+            art.innerHTML = ` <div class="blog-media">
+            ${
+              p.img
+                ? `<img src="${p.img}" alt="${p.titulo}" loading="lazy" decoding="async">`
+                : `<span class="ph">IMAGEN</span>`
+            }
+          </div>
+					<header class="blog-header">
+						<span class="post-date" aria-label="Fecha">${formateaFecha(p.fecha)}</span>
+						<span class="post-tag" data-tag="${p.tag}">${p.tag}</span>
+					</header>
+					<h2 class="post-title">${p.titulo}</h2>
+					<p class="post-excerpt">${p.resumen}</p>
+					<button class="btn btn-sm" aria-label="Leer más sobre ${
+            p.titulo
+          }">Leer más</button>`;
+            frag.appendChild(art);
+          }
+        );
+        if (!frag.children.length) {
+          const empty = document.createElement("p");
+          empty.className = "empty-msg";
+          empty.textContent = "No hay artículos para este filtro todavía.";
+          grid.appendChild(empty);
+        } else {
+          grid.appendChild(frag);
+        }
+      }
+
+      chipRow.addEventListener("click", (e) => {
+        const btn = e.target.closest(".chip");
+        if (!btn) return;
+        chipRow
+          .querySelectorAll(".chip")
+          .forEach((c) => c.classList.remove("active"));
+        btn.classList.add("active");
+        renderPosts(btn.dataset.filter);
+      });
+
+      renderPosts();
+      chipRow.querySelector(".chip").classList.add("active");
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

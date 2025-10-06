@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contacto | TiendaTech</title>
+    <meta
+      name="description"
+      content="Formulario de contacto y canales de soporte de TiendaTech."
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="topbar container">
+        <div class="branding">
+          <a class="logo" href="../index.html">⚡ Tienda<span>Tech</span></a>
+          <p class="tagline">Montajes y setups.</p>
+        </div>
+        <nav class="main-nav">
+          <ul class="nav-list">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="galeria.html">Blog</a></li>
+            <li><a class="active" href="contacto.html">Contacto</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+          </ul>
+          <button
+            class="nav-toggle"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </nav>
+        <div class="utility">
+          <div class="search" role="search">
+            <input id="search" placeholder="Buscar..." autocomplete="off" />
+            <ul id="search-suggestions" class="suggestions" role="listbox"></ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content container" id="contenido">
+      <section class="section-head" aria-labelledby="contactTitle">
+        <h1 id="contactTitle">Contacto</h1>
+        <p>
+          Cuéntanos tu necesidad: asesoría de componentes, montaje personalizado
+          o soporte post-venta.
+        </p>
+      </section>
+
+      <div
+        class="contact-layout"
+        style="
+          display: grid;
+          gap: 2rem;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          align-items: start;
+        "
+      >
+        <form
+          id="contactForm"
+          novalidate
+          class="card"
+          style="
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+          "
+        >
+          <h2 style="font-size: 1.1rem; margin: 0">Envíanos un mensaje</h2>
+          <div class="field-group">
+            <label for="cNombre">Nombre</label>
+            <input
+              id="cNombre"
+              name="nombre"
+              required
+              minlength="2"
+              placeholder="Tu nombre"
+            />
+            <small class="field-msg" data-for="cNombre"></small>
+          </div>
+          <div class="field-group">
+            <label for="cEmail">Email</label>
+            <input
+              id="cEmail"
+              name="email"
+              type="email"
+              required
+              placeholder="tucorreo@dominio.com"
+            />
+            <small class="field-msg" data-for="cEmail"></small>
+          </div>
+          <div class="field-group">
+            <label for="cTipo">Tipo de consulta</label>
+            <select id="cTipo" name="tipo" required>
+              <option value="" selected disabled>Selecciona</option>
+              <option value="asesoria">Asesoría hardware</option>
+              <option value="montaje">Montaje personalizado</option>
+              <option value="soporte">Soporte / Garantía</option>
+              <option value="otro">Otro</option>
+            </select>
+            <small class="field-msg" data-for="cTipo"></small>
+          </div>
+          <div class="field-group">
+            <label for="cMensaje">Mensaje</label>
+            <textarea
+              id="cMensaje"
+              name="mensaje"
+              required
+              minlength="10"
+              rows="6"
+              placeholder="Describe tu consulta con detalle..."
+            ></textarea>
+            <small class="field-msg" data-for="cMensaje"></small>
+          </div>
+          <div
+            class="field-group"
+            style="display: flex; align-items: center; gap: 0.5rem"
+          >
+            <input type="checkbox" id="cPriv" required />
+            <label for="cPriv" style="margin: 0; font-size: 0.75rem"
+              >Acepto la
+              <a href="privacidad.html">Política de Privacidad</a>.</label
+            >
+          </div>
+          <button type="submit" class="btn" style="align-self: flex-start">
+            Enviar
+          </button>
+          <div
+            id="contactFeedback"
+            role="status"
+            aria-live="polite"
+            style="font-size: 0.7rem; min-height: 1.2rem"
+          ></div>
+        </form>
+
+        <aside
+          class="card"
+          style="
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+          "
+        >
+          <h2 style="font-size: 1.1rem; margin: 0">Canales Directos</h2>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> contacto@tiendatech.com</li>
+            <li><strong>Soporte:</strong> soporte@tiendatech.com</li>
+            <li><strong>Tel:</strong> +34 123 456 789</li>
+          </ul>
+          <div
+            class="info-block"
+            style="font-size: 0.7rem; opacity: 0.75; line-height: 1.5"
+          >
+            <p><strong>Horario:</strong> L-V 09:00–18:00 CET</p>
+            <p>Tiempo medio de respuesta: 24h laborables.</p>
+            <p>
+              Incluye referencias de modelo (CPU, GPU, placa) si tu duda es
+              técnica para agilizar.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid container">
+        <div class="f-brand">
+          <div class="logo">⚡ Tienda<span>Tech</span></div>
+          <p>Rendimiento y confiabilidad.</p>
+        </div>
+        <nav class="f-nav">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="galeria.html">Blog</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+          </ul>
+        </nav>
+        <div class="f-contact">
+          <h4>Contacto</h4>
+          <ul class="contact-list">
+            <li>Email: contacto@tiendatech.com</li>
+            <li>Tel: +34 123 456 789</li>
+          </ul>
+        </div>
+        <div class="f-social">
+          <h4>Redes</h4>
+          <div class="social-buttons">
+            <a class="soc-btn" href="#" aria-label="Facebook">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                style="vertical-align: middle"
+              >
+                <path
+                  d="M17 2.1h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3v3h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3v7a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-7h-2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h2v-3a5 5 0 0 1 5-5z"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a class="soc-btn" href="#" aria-label="Twitter">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                style="vertical-align: middle"
+              >
+                <path
+                  d="M22 5.92a8.38 8.38 0 0 1-2.36.65A4.13 4.13 0 0 0 21.4 4.1a8.19 8.19 0 0 1-2.6 1A4.11 4.11 0 0 0 12 8.09v.5A11.65 11.65 0 0 1 3 4.6a4.11 4.11 0 0 0 1.27 5.48A4.07 4.07 0 0 1 2.8 9v.05a4.11 4.11 0 0 0 3.29 4A4.09 4.09 0 0 1 3 13.1a4.13 4.13 0 0 0 3.83 2.85A8.24 8.24 0 0 1 2 18.13a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.36-.01-.54A8.18 8.18 0 0 0 22 5.92z"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a class="soc-btn" href="#" aria-label="Instagram">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                style="vertical-align: middle"
+              >
+                <rect
+                  x="2"
+                  y="2"
+                  width="20"
+                  height="20"
+                  rx="5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="legal container">
+        <small>© <span id="year"></span> TiendaTech.</small>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/search.js"></script>
+    <script>
+      const form = document.getElementById("contactForm");
+      const feedback = document.getElementById("contactFeedback");
+      const yearEl = document.getElementById("year");
+      yearEl.textContent = new Date().getFullYear();
+
+      function showError(id, msg) {
+        const small = document.querySelector(`.field-msg[data-for="${id}"]`);
+        if (small) {
+          small.textContent = msg;
+          small.style.color = "var(--accent)";
+        }
+      }
+      function clearErrors() {
+        document.querySelectorAll(".field-msg").forEach((s) => {
+          s.textContent = "";
+        });
+      }
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        clearErrors();
+        feedback.textContent = "";
+        const nombre = form.cNombre.value.trim();
+        const email = form.cEmail.value.trim();
+        const tipo = form.cTipo.value;
+        const mensaje = form.cMensaje.value.trim();
+        const priv = form.cPriv.checked;
+        let ok = true;
+        if (nombre.length < 2) {
+          showError("cNombre", "Mínimo 2 caracteres");
+          ok = false;
+        }
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+          showError("cEmail", "Email no válido");
+          ok = false;
+        }
+        if (!tipo) {
+          showError("cTipo", "Selecciona una opción");
+          ok = false;
+        }
+        if (mensaje.length < 10) {
+          showError("cMensaje", "Explica un poco más");
+          ok = false;
+        }
+        if (!priv) {
+          feedback.textContent = "Debes aceptar la política.";
+          feedback.style.color = "var(--accent)";
+          ok = false;
+        }
+        if (!ok) return;
+        // Simulación de envío
+        feedback.style.color = "var(--success, #3cb179)";
+        feedback.textContent = "Mensaje enviado. Te responderemos pronto.";
+        form.reset();
+        form.cNombre.focus();
+      });
+    </script>
+  </body>
+</html>

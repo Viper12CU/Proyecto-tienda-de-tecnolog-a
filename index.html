@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TiendaTech | Innovación a tu Alcance</title>
+    <meta name="description" content="Tienda de tecnología: portátiles, PCs, smartphones, periféricos y más. Innovación, rendimiento y soporte confiable." />
+    <meta name="theme-color" content="#0f1115" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header" role="banner">
+        <div class="topbar container">
+            <div class="branding" aria-label="Identidad de la marca">
+                <div class="logo" aria-label="TiendaTech">⚡ Tienda<span>Tech</span></div>
+                <p class="tagline">Hardware premium, asesoría experta.</p>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a class="active" href="index.html">Inicio</a></li>
+                    <li><a href="pages/productos.html">Productos</a></li>
+                    <li><a href="pages/galeria.html">Blog</a></li>
+                    <li><a href="pages/contacto.html">Contacto</a></li>
+                    <li><a href="pages/privacidad.html">Privacidad</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            </nav>
+            <div class="utility">
+                <div class="search" role="search">
+                    <label for="search" class="visually-hidden">Buscar</label>
+                    <input type="text" id="search" autocomplete="off" placeholder="Buscar productos, categorías..." aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-owns="search-suggestions" />
+                    <ul id="search-suggestions" class="suggestions" role="listbox" aria-label="Sugerencias de búsqueda"></ul>
+                </div>
+                <div class="profile-menu">
+                    <button id="profileToggle" class="profile-btn" aria-haspopup="true" aria-expanded="false">Perfil ▾</button>
+                    <div class="profile-panel" id="profilePanel" hidden>
+                        <div class="panel-section" id="authSection">
+                            <div class="tabs" role="tablist" aria-label="Autenticación">
+                                <button class="tab active" role="tab" aria-selected="true" data-tab="login" id="tab-login">Iniciar</button>
+                                <button class="tab" role="tab" aria-selected="false" data-tab="register" id="tab-register">Crear cuenta</button>
+                            </div>
+                            <div class="tab-panels">
+                                <form id="login-form" class="auth-form panel active" role="tabpanel" aria-labelledby="tab-login" novalidate>
+                                    <h3>Acceder</h3>
+                                    <div class="field">
+                                        <label for="loginEmail">Correo</label>
+                                        <input id="loginEmail" name="email" type="email" required placeholder="tú@correo.com" autocomplete="email" />
+                                        <small class="error" data-error-for="loginEmail"></small>
+                                    </div>
+                                    <div class="field">
+                                        <label for="loginPassword">Contraseña</label>
+                                        <input id="loginPassword" name="password" type="password" required minlength="6" autocomplete="current-password" />
+                                        <small class="error" data-error-for="loginPassword"></small>
+                                    </div>
+                                    <button type="submit" class="btn primary full">Entrar</button>
+                                </form>
+                                <form id="register-form" class="auth-form panel" role="tabpanel" aria-labelledby="tab-register" novalidate>
+                                    <h3>Crear Cuenta</h3>
+                                    <div class="field">
+                                        <label for="regName">Nombre completo</label>
+                                        <input id="regName" name="name" type="text" required minlength="3" />
+                                        <small class="error" data-error-for="regName"></small>
+                                    </div>
+                                    <div class="field">
+                                        <label for="regEmail">Correo</label>
+                                        <input id="regEmail" name="email" type="email" required autocomplete="email" />
+                                        <small class="error" data-error-for="regEmail"></small>
+                                    </div>
+                                    <div class="field">
+                                        <label for="regPassword">Contraseña</label>
+                                        <input id="regPassword" name="password" type="password" required minlength="6" />
+                                        <small class="error" data-error-for="regPassword"></small>
+                                    </div>
+                                    <button type="submit" class="btn gradient full">Registrarse</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section class="hero container" aria-label="Promoción principal">
+            <div class="hero-content">
+                <h1>Potencia. Rendimiento. <span class="accent-text">Confianza.</span></h1>
+                <p class="lead">Equipos seleccionados para gamers, desarrolladores y creadores exigentes. Vive la experiencia de un hardware optimizado.</p>
+                <div class="hero-actions">
+                    <a href="pages/productos.html" class="btn primary">Ver productos</a>
+                    <a href="pages/contacto.html" class="btn outline">Contáctanos</a>
+                </div>
+                <ul class="stats" aria-label="Indicadores de la empresa">
+                    <li><strong>+500</strong><span>Productos</span></li>
+                    <li><strong>+1.2K</strong><span>Clientes</span></li>
+                    <li><strong>24/7</strong><span>Soporte</span></li>
+                </ul>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="gradient-orb orb-a"></div>
+                <div class="gradient-orb orb-b"></div>
+            </div>
+        </section>
+    </header>
+
+    <main id="contenido" class="main-content">
+        <section class="categories container" aria-labelledby="catTitle">
+            <div class="section-head">
+                <h2 id="catTitle">Categorías destacadas</h2>
+                <p>Explora las líneas principales de nuestro catálogo técnico.</p>
+            </div>
+            <div class="grid cat-grid">
+                <article class="card cat-card">
+                    <h3>Portátiles</h3>
+                    <p>Ultrabooks y estaciones de trabajo.</p>
+                    <a href="pages/productos.html#portatiles" class="more">Ver más →</a>
+                </article>
+                <article class="card cat-card">
+                    <h3>PC Gaming</h3>
+                    <p>Rendimiento extremo para esports.</p>
+                    <a href="pages/productos.html#pc" class="more">Ver más →</a>
+                </article>
+                <article class="card cat-card">
+                    <h3>Smartphones</h3>
+                    <p>5G, cámaras avanzadas y autonomía.</p>
+                    <a href="pages/productos.html#smartphones" class="more">Ver más →</a>
+                </article>
+                <article class="card cat-card">
+                    <h3>Periféricos</h3>
+                    <p>Teclados, ratones y monitores Pro.</p>
+                    <a href="pages/productos.html#perifericos" class="more">Ver más →</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured container" aria-labelledby="featTitle">
+            <div class="section-head">
+                <h2 id="featTitle">Productos destacados</h2>
+                <p>Selección curada según rendimiento, calidad y demanda.</p>
+            </div>
+            <div class="grid product-grid" id="featuredProducts">
+                <!-- JS inyectará tarjetas de productos -->
+            </div>
+        </section>
+
+        <section class="gallery-preview container" aria-labelledby="galTitle">
+            <div class="section-head">
+                <h2 id="galTitle">Blog</h2>
+                <p>Noticias, análisis y tendencias de hardware.</p>
+            </div>
+            <div class="grid gallery-grid" id="homeGallery">
+                <div class="skeleton"></div>
+                <div class="skeleton"></div>
+                <div class="skeleton"></div>
+                <div class="skeleton"></div>
+            </div>
+            <div class="center mt-lg">
+                <a href="pages/galeria.html" class="btn subtle">Ver blog</a>
+            </div>
+        </section>
+
+        <section class="blog-preview container" aria-labelledby="blogTitle">
+            <div class="section-head">
+                <h2 id="blogTitle">Últimos artículos</h2>
+                <p>Tendencias, comparativas y guías técnicas.</p>
+            </div>
+            <div class="grid blog-grid" id="homeBlog">
+                <article class="card blog-card">
+                    <h3>Cómo elegir tu GPU en 2025</h3>
+                    <p>VRAM, consumo, rendimiento raster y trazado de rayos.</p>
+                    <a href="#" class="more">Leer →</a>
+                </article>
+                <article class="card blog-card">
+                    <h3>DDR5 vs DDR4</h3>
+                    <p>Latencias reales y escenarios donde importa.</p>
+                    <a href="#" class="more">Leer →</a>
+                </article>
+                <article class="card blog-card">
+                    <h3>Monitores para Creativos</h3>
+                    <p>Colorimetría, HDR y calibración profesional.</p>
+                    <a href="#" class="more">Leer →</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta-newsletter container gradient-surface" aria-labelledby="newsTitle">
+            <div class="newsletter-wrapper">
+                <h2 id="newsTitle">Recibe novedades y ofertas</h2>
+                <p>Un email semanal. Sin spam, solo valor técnico.</p>
+                <form id="newsletterForm" class="inline-form" novalidate>
+                    <label for="newsEmail" class="visually-hidden">Correo electrónico</label>
+                    <input type="email" id="newsEmail" name="email" required placeholder="tu@correo.com" />
+                    <button type="submit" class="btn primary">Suscribirme</button>
+                    <small class="error" data-error-for="newsEmail"></small>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-grid container">
+            <div class="f-brand">
+                <div class="logo">⚡ Tienda<span>Tech</span></div>
+                <p>Rendimiento y confiabilidad para cada proyecto.</p>
+            </div>
+            <nav class="f-nav" aria-label="Enlaces rápidos">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="pages/productos.html">Productos</a></li>
+                    <li><a href="pages/galeria.html">Blog</a></li>
+                    <li><a href="pages/contacto.html">Contacto</a></li>
+                    <li><a href="pages/privacidad.html">Privacidad</a></li>
+                </ul>
+            </nav>
+            <div class="f-contact">
+                <h4>Contacto</h4>
+                <ul class="contact-list">
+                    <li><strong>Email:</strong> contacto@tiendatech.com</li>
+                    <li><strong>Tel:</strong> +34 123 456 789</li>
+                    <li><strong>Horario:</strong> 09:00 - 19:00</li>
+                </ul>
+            </div>
+            <div class="f-social">
+                <h4>Redes</h4>
+                <div class="social-buttons">
+                    <a class="soc-btn" href="#" aria-label="Facebook">
+					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:middle;"><path d="M17 2.1h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3v3h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3v7a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-7h-2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h2v-3a5 5 0 0 1 5-5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+				</a>
+				<a class="soc-btn" href="#" aria-label="Twitter">
+					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:middle;"><path d="M22 5.92a8.38 8.38 0 0 1-2.36.65A4.13 4.13 0 0 0 21.4 4.1a8.19 8.19 0 0 1-2.6 1A4.11 4.11 0 0 0 12 8.09v.5A11.65 11.65 0 0 1 3 4.6a4.11 4.11 0 0 0 1.27 5.48A4.07 4.07 0 0 1 2.8 9v.05a4.11 4.11 0 0 0 3.29 4A4.09 4.09 0 0 1 3 13.1a4.13 4.13 0 0 0 3.83 2.85A8.24 8.24 0 0 1 2 18.13a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.36-.01-.54A8.18 8.18 0 0 0 22 5.92z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+				</a>
+				<a class="soc-btn" href="#" aria-label="Instagram">
+					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:middle;"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+				</a>
+                </div>
+            </div>
+        </div>
+        <div class="legal container">
+            <small>© <span id="year"></span> TiendaTech. Todos los derechos reservados.</small>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>
